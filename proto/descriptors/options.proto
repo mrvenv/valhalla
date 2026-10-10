@@ -371,6 +371,23 @@ message Costing {
     oneof has_use_curvature {
       float use_curvature = 100;
     }
+
+    // fuel consumption model, truck costing only
+    oneof has_fuel_weight {
+      float fuel_weight = 101;
+    }
+    oneof has_fuel_cost_factor {
+      float fuel_cost_factor = 102;
+    }
+    oneof has_fuel_alpha0 {
+      float fuel_alpha0 = 103;
+    }
+    oneof has_fuel_alpha1 {
+      float fuel_alpha1 = 104;
+    }
+    oneof has_fuel_alpha2 {
+      float fuel_alpha2 = 105;
+    }
   }
 
   oneof has_options {
