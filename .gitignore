@@ -63,3 +63,6 @@ proto/typescript/valhallajs-proto-*
 /Cargo.lock
 /target
 src/bindings/rust/examples/target
+
+# local tileset (make data)
+/data/
